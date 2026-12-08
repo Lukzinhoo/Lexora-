@@ -16,13 +16,13 @@
 ---
 
 
-## Demonstracao online
+## Demonstração online
 
 [![Acessar Website](https://img.shields.io/badge/ACESSAR_WEBSITE-1B422F?style=for-the-badge&logo=netlify&logoColor=white)](https://lexora-advocacia.netlify.app)
 
 **Website:** https://lexora-advocacia.netlify.app
 
-**Status:** Online e disponivel publicamente.
+**Status:** Online e disponível publicamente.
 
 ---
 
@@ -153,10 +153,56 @@ projeto for demonstrativo.
 
 ## Segurança
 
-O projeto possui configurações iniciais de segurança HTTP,
-incluindo proteção contra clickjacking, MIME sniffing,
-controle de permissões e política parcial de segurança
-de conteúdo.
+![Security](https://img.shields.io/badge/Security-Hardened-1B422F?style=for-the-badge&logo=github)
+![HTTPS](https://img.shields.io/badge/HTTPS-Enabled-228B22?style=for-the-badge)
+![Deploy](https://img.shields.io/badge/Netlify-Production-00C7B7?style=for-the-badge&logo=netlify)
+
+O projeto incorpora práticas de segurança web, proteção do código-fonte e auditoria de dependências.
+
+### Segurança da aplicação
+
+- HTTPS e HSTS.
+- Content Security Policy (CSP).
+- Proteção parcial contra Cross-Site Scripting (XSS).
+- Restrição de scripts externos não autorizados.
+- Bloqueio de eval() e new Function().
+- Bloqueio de eventos JavaScript inline.
+- Proteção contra clickjacking.
+- Proteção contra MIME sniffing.
+- Permissions Policy.
+- Referrer Policy.
+
+### Segurança do repositório
+
+- GitHub Secret Scanning.
+- Push Protection.
+- Dependabot Alerts.
+- Dependabot Security Updates.
+- CodeQL Analysis.
+- Proteção da branch principal.
+- Auditoria de credenciais com Gitleaks.
+- Proteção dos arquivos de ambiente.
+
+### Resultados da auditoria
+
+| Validação | Resultado |
+|---|---|
+| Build de produção | Aprovado |
+| TypeScript | Aprovado |
+| Páginas geradas no build | 18 |
+| Páginas testadas com Playwright | 5 de 5 |
+| Erros JavaScript no teste | 0 |
+| Violações da CSP ativa no carregamento | 0 |
+| Vulnerabilidades detectadas pelo npm audit | 0 |
+| Credenciais expostas detectadas no Git | 0 |
+| Cabeçalhos de segurança em produção | Validados |
+
+### Manutenção preventiva
+
+A segurança do projeto deve ser revisada continuamente.
+As auditorias realizadas não garantem ausência de vulnerabilidades.
+A política CSP mantém compatibilidade com scripts inline do Next.js,
+portanto a proteção contra XSS permanece parcial.
 
 ## Status do projeto
 
