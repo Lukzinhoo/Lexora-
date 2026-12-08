@@ -1,0 +1,32 @@
+﻿node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.log
+next-env.d.ts
+
+# Dependencias
+/node_modules/
+
+# Next.js
+/.next/
+/out/
+/build/
+
+# Variaveis de ambiente
+.env*
+!.env.example
+
+# Arquivos temporarios
+*.log
+*.bak
+*.tsbuildinfo
+
+# Vercel
+.vercel/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
