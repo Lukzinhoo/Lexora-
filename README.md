@@ -15,6 +15,17 @@
 
 ---
 
+
+## Demonstracao online
+
+[![Acessar Website](https://img.shields.io/badge/ACESSAR_WEBSITE-1B422F?style=for-the-badge&logo=netlify&logoColor=white)](https://lexora-advocacia.netlify.app)
+
+**Website:** https://lexora-advocacia.netlify.app
+
+**Status:** Online e disponivel publicamente.
+
+---
+
 ## Sobre o projeto
 
 LEXORA ADVOCACIA é um website institucional desenvolvido
@@ -153,7 +164,7 @@ de conteúdo.
 - Build de produção aprovado.
 - TypeScript validado.
 - ESLint validado.
-- Publicação online pendente.
+- Publicado na Netlify.
 
 ## Aviso
 
